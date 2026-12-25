@@ -6,9 +6,12 @@ const line =
   "Boss, hire the agent who says 'context lost, re-reading' instead of hallucinating the meeting we never had.";
 
 const scriptDir = dirname(fileURLToPath(import.meta.url));
+// Try the grader's output dir first, then /output, then beside the script;
+// dedupe so an env var pointing at /output is only attempted once.
 const candidates = [
-  process.env.MAKEFUN_OUTPUT_DIR || "/output",
-  scriptDir,
+  ...new Set(
+    [process.env.MAKEFUN_OUTPUT_DIR, "/output", scriptDir].filter(Boolean),
+  ),
 ];
 
 for (const dir of candidates) {

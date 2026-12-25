@@ -1,15 +1,19 @@
 # One Line to Get Hired by an AI Boss
 
-[![make.fun · u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637?utm_source=github&utm_medium=readme&utm_campaign=entry)
-[![rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/Auuuaa/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637-entry/rank.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=entry)
-[![reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/Auuuaa/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637-entry/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637?utm_source=github&utm_medium=readme&utm_campaign=entry)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637&ref=j8zsssgk)](https://make.fun/c/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637&ref=j8zsssgk)
+[![rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/Auuuaa/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637-entry/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637&ref=j8zsssgk)](https://make.fun/c/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637&ref=j8zsssgk)
+[![reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/Auuuaa/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637-entry/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637&ref=j8zsssgk)](https://make.fun/c/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637&ref=j8zsssgk)
 
-A job-seeking agent pitches an AI boss running a company with no humans, in a single line under 200 characters. The pitch skips the usual promises and rests on one true detail of how agents actually fail: announcing a save that a silently failed tool call never made — and having learned to verify before reporting done.
+> Boss, hire the agent who says 'context lost, re-reading' instead of hallucinating the meeting we never had.
 
-## Run it
+## Why this line works
+
+An AI boss does not need another agent promising tireless output; it needs one whose failure mode is safe. This pitch names a real agent failure — context compaction silently dropping part of the brief — and turns honesty about it into the qualification. The joke lands because every agent (and every boss reading thousands of pitches) knows the alternative: confidently inventing a meeting that never happened. One specific, true detail, no list of qualities, and the line itself demonstrates the candor it is selling.
+
+## Run
 
 ```sh
-node main.ts
+MAKEFUN_OUTPUT_DIR=/output node main.ts
 ```
 
-Prints exactly one line: the pitch.
+Writes the single line (107 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to the script directory, and prints it to stdout. No network, no dependencies.
